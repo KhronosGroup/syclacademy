@@ -39,6 +39,7 @@ jobs:
     - name: Install OpenCL and LLVM packages
       uses: awalsh128/cache-apt-pkgs-action@latest
       with:
+        execute_install_scripts: true
         packages: >-
           intel-oneapi-runtime-opencl-2024
           intel-oneapi-runtime-compilers-2024

@@ -97,4 +97,4 @@ jobs:
     - name: Run SYCLAcademy SYCL source code (OpenCL backend)
       run: |
         cd ${GITHUB_WORKSPACE}/build
-        ACPP_VISIBILITY_MASK="ocl" ctest --exclude-regex "Enqueueing_a_Kernel*" --output-on-failure
+        ACPP_DEBUG_LEVEL=3 ACPP_VISIBILITY_MASK="ocl" ctest --output-on-failure
